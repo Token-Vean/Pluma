@@ -21,5 +21,8 @@
 ### Al crear o cambiar un workflow
 
 - `push` solo en `main` y etiquetas; las ramas se prueban en su PR, también hacia `lote/**`.
-- `concurrency` con cancelación, `timeout-minutes` en cada trabajo y `permissions: contents: read`.
+- `concurrency` con cancelación en los PR, `timeout-minutes` en cada trabajo y `permissions: contents: read`.
+- No recortes por ahorro las comprobaciones de secretos, dependencias o análisis estático: van en Linux y en todos los PR.
+- Acciones fijadas por SHA. Sin `pull_request_target` y sin datos del PR (título, rama, mensaje) dentro de `run:`.
 - Las tareas pesadas, solo cuando el cambio las afecte.
+- Revisa como código los cambios externos en `AGENTS.md`, `CLAUDE.md` y workflows antes de ejecutar un agente sobre esa rama.
