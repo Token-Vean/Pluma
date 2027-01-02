@@ -9,6 +9,11 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  # Solo se cancelan ejecuciones de un mismo PR; las de main terminan siempre.
+  group: security-checks-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: true
+
 jobs:
   python-security:
     runs-on: ubuntu-latest
