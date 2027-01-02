@@ -12,8 +12,9 @@
 #      actualizadas sin intervención manual.
 #
 # Las actualizaciones agrupadas reducen el ruido de PR cuando varias
-# dependencias suben a la vez. Las CVE de seguridad se notifican siempre
-# como PR individual con etiqueta "security", al margen del agrupamiento.
+# dependencias suben a la vez y llegan una vez al mes. Las de seguridad van en
+# un PR aparte, también agrupado, sin esperar al calendario. Requieren
+# «Dependabot security updates» activado en los ajustes del repositorio.
 # =============================================================================
 
 version: 2
@@ -22,8 +23,7 @@ updates:
   - package-ecosystem: "pip"
     directory: "/backend"
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "monthly"
       time: "07:00"
       timezone: "Europe/Madrid"
     open-pull-requests-limit: 5
@@ -39,13 +39,15 @@ updates:
         update-types:
           - "minor"
           - "patch"
+      python-seguridad:
+        applies-to: security-updates
+        patterns: ["*"]
 
   # --- GitHub Actions ---------------------------------------------------------
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "monthly"
       time: "07:00"
       timezone: "Europe/Madrid"
     open-pull-requests-limit: 3

@@ -22,8 +22,9 @@ a los usuarios a ser atacados antes de que haya un parche disponible.
 
 En su lugar:
 
-1. Envíe un correo electrónico al mantenedor del proyecto con el
-   asunto `[SEC] PlumA – <breve descripción>`.
+1. Abra un [informe privado en GitHub](https://github.com/Token-Vean/Pluma/security/advisories/new)
+   con el título `[SEC] PlumA – <breve descripción>`. Solo lo verán el
+   mantenedor y quien lo envía. No adjunte documentos reales.
 
 2. Incluya, en la medida en que pueda:
 
@@ -35,9 +36,6 @@ En su lugar:
    - Versión del PlumA y del sistema operativo en
      que se observó.
    - Cualquier propuesta de mitigación que se le ocurra.
-
-3. Puede cifrar el correo con GPG si lo desea; la clave pública está
-   disponible en los canales habituales del autor.
 
 ## Qué puede esperar
 
