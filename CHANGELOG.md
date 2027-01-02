@@ -75,7 +75,8 @@ configuración distribuida lleva su propio número.
 - Bloqueo de modelos cloud de Ollama por su nombre (PR #20).
 - Filtrado de modelos remotos por los metadatos de Ollama en el catálogo y
   comprobación con `/api/show` antes de procesar texto o imágenes (PR #23).
-- `pypdf` 6.21.2 → 6.21.4: corrige, entre otros, CVE-2026-119203.
+- `pypdf` 6.21.2 → 7.3.1: corrige, entre otros, CVE-2026-119203 y
+  CVE-2026-150312 (consumo de memoria con tablas CMap manipuladas en un PDF).
 
 ### Pendiente antes de publicar
 

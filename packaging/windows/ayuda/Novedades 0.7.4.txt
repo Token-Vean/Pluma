@@ -30,7 +30,7 @@ actualizar en todas las instalaciones.
   Ollama no confirma que el modelo está descargado en el equipo.
 - **Registros sin nombres de fichero.** El registro del reconocimiento de
   texto (OCR) ya no incluye el nombre del documento subido.
-- **pypdf 6.21.4.** Corrige nuevos fallos de agotamiento de memoria o CPU al
+- **pypdf 7.3.1.** Corrige nuevos fallos de agotamiento de memoria o CPU al
   leer PDF malformados.
 
 ## Instalación

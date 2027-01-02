@@ -31,7 +31,7 @@ dependencies = [
     "pyyaml>=6.0.3,<7",
 
     # Procesamiento de documentos
-    "pypdf>=6.21.2,<7",
+    "pypdf>=7.2.0,<8",
     "pypdfium2>=5.7.1,<6",
     "python-docx>=1.2.0,<2",
     "Pillow>=13.0.0,<14",
